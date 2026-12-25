@@ -1,7 +1,7 @@
 {
   "interactionModel": {
     "languageModel": {
-      "invocationName": "navi albo",
+      "invocationName": "ma discothèque",
       "intents": [
         {
           "name": "AMAZON.CancelIntent",

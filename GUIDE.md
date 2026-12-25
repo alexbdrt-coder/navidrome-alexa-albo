@@ -2,6 +2,8 @@
 
 Skill Alexa auto-hébergée pour écouter la bibliothèque Navidrome du homelab Albo sur les Echo.
 
+**Invocation vocale : « ma discothèque »** (le nom de la skill reste « Navi Albo » dans la console ; « Navi Albo » n'était pas reconnu par les Echo en français).
+
 ## Serveur (déjà en place)
 
 - Domaine public : `https://immich-bald.duckdns.org/navi-alexa/` (même certificat Let's Encrypt que l'hôte Immich, aucun nouveau certificat).
@@ -33,10 +35,10 @@ Skill Alexa auto-hébergée pour écouter la bibliothèque Navidrome du homelab 
 
 ## Commandes
 
-- « Alexa, ouvre Navi Albo » puis « joue du hardstyle » / « joue Angerfist » / « joue l'album … de … »
-- « Alexa, demande à Navi Albo de jouer du rock »
+- « Alexa, ouvre ma discothèque » puis « joue du hardstyle » / « joue Angerfist » / « joue l'album … de … »
+- « Alexa, demande à ma discothèque de jouer du rock »
 - « Alexa, pause », « Alexa, suivant », « Alexa, précédent », « Alexa, arrête »
-- « Alexa, ouvre Navi Albo » puis « quelle chanson joue » / « ajoute cette chanson à mes favoris »
-- « Alexa, demande à Navi Albo de jouer mes favoris » / « de jouer de la musique aléatoire »
+- « Alexa, ouvre ma discothèque » puis « quelle chanson joue » / « ajoute cette chanson à mes favoris »
+- « Alexa, demande à ma discothèque de jouer mes favoris » / « de jouer de la musique aléatoire »
 
 Remarque : la voix de réponse de la skill est en français ; les noms d'artistes/albums doivent être prononcés comme dans la bibliothèque.
