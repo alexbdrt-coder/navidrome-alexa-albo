@@ -1,0 +1,222 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "navi albo",
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PauseIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NextIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.PreviousIntent",
+          "samples": []
+        },
+        {
+          "name": "NaviSonicPlayMusicByArtist",
+          "slots": [
+            {
+              "name": "artist",
+              "type": "AMAZON.MusicGroup"
+            }
+          ],
+          "samples": [
+            "joue {artist}",
+            "joue des chansons de {artist}",
+            "joue de la musique de {artist}",
+            "mets {artist}",
+            "joue les morceaux de {artist}"
+          ]
+        },
+        {
+          "name": "NaviSonicPlayAlbumByArtist",
+          "slots": [
+            {
+              "name": "album",
+              "type": "AMAZON.MusicAlbum"
+            },
+            {
+              "name": "artist",
+              "type": "AMAZON.MusicGroup"
+            }
+          ],
+          "samples": [
+            "joue l'album {album}",
+            "joue l'album {album} de {artist}",
+            "mets l'album {album}",
+            "mets l'album {album} de {artist}",
+            "joue {album} de {artist}"
+          ]
+        },
+        {
+          "name": "NaviSonicPlayPlaylist",
+          "slots": [
+            {
+              "name": "playlist",
+              "type": "playlist_names"
+            }
+          ],
+          "samples": [
+            "joue la playlist {playlist}",
+            "mets la playlist {playlist}",
+            "joue {playlist}"
+          ]
+        },
+        {
+          "name": "NaviSonicSongDetails",
+          "slots": [],
+          "samples": [
+            "quelle chanson joue",
+            "qu'est-ce qui joue",
+            "qui chante",
+            "c'est quoi cette chanson",
+            "quelle est cette chanson",
+            "quel album"
+          ]
+        },
+        {
+          "name": "NaviSonicStarSong",
+          "slots": [],
+          "samples": [
+            "ajoute cette chanson à mes favoris",
+            "mets cette chanson en favori",
+            "j'aime cette chanson",
+            "ajoute ce morceau aux favoris"
+          ]
+        },
+        {
+          "name": "NaviSonicUnstarSong",
+          "slots": [],
+          "samples": [
+            "retire cette chanson de mes favoris",
+            "je n'aime pas cette chanson",
+            "enlève ce morceau des favoris",
+            "retire le favori"
+          ]
+        },
+        {
+          "name": "NaviSonicPlaySongByArtist",
+          "slots": [
+            {
+              "name": "song",
+              "type": "AMAZON.MusicRecording"
+            },
+            {
+              "name": "artist",
+              "type": "AMAZON.MusicGroup"
+            }
+          ],
+          "samples": [
+            "joue la chanson {song}",
+            "joue {song}",
+            "joue la chanson {song} de {artist}",
+            "joue {song} de {artist}",
+            "joue {song} par {artist}"
+          ]
+        },
+        {
+          "name": "NaviSonicPlayFavouriteSongs",
+          "slots": [],
+          "samples": [
+            "joue mes favoris",
+            "joue mes chansons favorites",
+            "joue mes morceaux préférés",
+            "joue mes titres préférés"
+          ]
+        },
+        {
+          "name": "NaviSonicPlayMusicByGenre",
+          "slots": [
+            {
+              "name": "genre",
+              "type": "AMAZON.Genre"
+            }
+          ],
+          "samples": [
+            "joue du {genre}",
+            "joue de la musique {genre}",
+            "mets du {genre}",
+            "joue {genre}",
+            "joue des chansons {genre}"
+          ]
+        },
+        {
+          "name": "NaviSonicPlayMusicRandom",
+          "slots": [],
+          "samples": [
+            "joue de la musique aléatoire",
+            "joue des chansons aléatoires",
+            "joue une sélection de musique",
+            "joue un mélange de morceaux",
+            "joue quelque chose au hasard",
+            "joue de la musique au hasard"
+          ]
+        },
+        {
+          "name": "NaviSonicRandomiseQueue",
+          "slots": [],
+          "samples": [
+            "mélange la file",
+            "mets la file en aléatoire",
+            "mélange",
+            "mélange les morceaux"
+          ]
+        }
+      ],
+      "types": [
+        {
+          "name": "playlist_names",
+          "values": [
+            {
+              "name": {
+                "value": "favoris"
+              }
+            },
+            {
+              "name": {
+                "value": "Hardcore"
+              }
+            },
+            {
+              "name": {
+                "value": "Année 80"
+              }
+            },
+            {
+              "name": {
+                "value": "Départ"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
